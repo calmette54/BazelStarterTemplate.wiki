@@ -1,4 +1,8 @@
+# Purpose
+
 This project is meant to be used as a template to start any software development projects for C/C++. 
+
+# Characteristics
 
 The main characteristics:
 
@@ -15,5 +19,3 @@ The project puts emphasis on providing tools that will take care of standardizin
 - continuous integration:
   - PRs are expected to successfully build and pass the tests one might've implemented
   - Automatic releases that include documentation, tarballs with the binaries and oci-images
-
-
