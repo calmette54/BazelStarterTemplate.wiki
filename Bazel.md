@@ -4,7 +4,27 @@
 
 ## Shared libraries
 
+```
+bazelisk build --config=<arch> //lib/greeter:greeter
+```
+
+The `--config=<arch>` can be used with the following values `x86_64` or `aarch64`.
+
+
 ## Binaries
+
+```
+bazelisk build --config=<arch> //standalone:hello-world
+```
+
+The `--config=<arch>` can be used with the following values `x86_64` or `aarch64`.
+
+> [!TIP]
+> It is also possible to execute the binary
+>
+> ```
+> bazelisk run --config=<arch> //standalone:hello-world
+> ```
 
 ## Tarballs
 
