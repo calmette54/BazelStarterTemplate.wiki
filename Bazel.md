@@ -92,4 +92,6 @@ bazelisk run standalone:push_image
 > [!CAUTION]
 > Currently not working.
 
+```
 bazelisk lint <target>
+```
