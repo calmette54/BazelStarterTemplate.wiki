@@ -1,0 +1,1 @@
+Basic implementation of a starter template based on other widely-spread projects.
