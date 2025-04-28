@@ -113,7 +113,7 @@ bazelisk build //documentation:docs
 The output (typically located in `bazel-bin/documentation/html`) contains the necessary files to render the documentation in a browser. 
 
 > [!TIP]
-> Try opening the `index.html` file with a browser and surf the documentation.
+> Try opening the `bazel-bin/documentation/html/index.html` file with a browser and enjoy your documentation.
 
 ## Format
 
