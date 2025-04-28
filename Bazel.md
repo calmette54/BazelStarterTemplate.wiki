@@ -86,4 +86,10 @@ bazelisk run standalone:push_image
 
 > [!WARNING]
 > Intended for pre-commit hook usage.
+
 ## Linter
+
+> [!CAUTION]
+> Currently not working.
+
+bazelisk lint <target>
