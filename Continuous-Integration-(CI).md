@@ -9,7 +9,7 @@
 Automatically bump the release version using [semantic versioning](https://semver.org/). This feature is based on the fact that the commit messages adhere to the [conventional commit](https://www.conventionalcommits.org/en/v1.0.0/) schema, which is enforced by a pre-commit hook.
 
 > [!TIP]
-> Use [commitizen](https://commitizen-tools.github.io/commitizen/) to help remind you the proper schema of your commit messages.
+> Use [commitizen](https://commitizen-tools.github.io/commitizen/) (i.e `cz commit`) to help remind you the proper schema of your commit messages.
 
 ## Attachments
 
