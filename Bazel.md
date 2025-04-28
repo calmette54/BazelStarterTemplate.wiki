@@ -1,27 +1,27 @@
 # Overview
 
-## Build
+# Build
 
-### Shared libraries
+## Shared libraries
 
-### Binaries
+## Binaries
 
-### Tarballs
+## Tarballs
 
-### OCI-images
+## OCI-images
 
-## Test
+# Test
 
-### Unit tests
+## Unit tests
 
-### Performance tests
+## Performance tests
 
-### Integration tests
+## Integration tests
 
-### Coverage tests
+## Coverage tests
 
-## Extras
+# Extras
 
-### Format
+## Format
 
-### Linter
+## Linter
