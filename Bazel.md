@@ -16,7 +16,7 @@ A Bazel target exists to generate a tarball with the binaries (i.e. `x86_64` or 
 The command has the following structure:
 
 ```
-bazelisk build --config=<arch> <target> [options]
+bazelisk build --config=<arch> //standalone:tar [options]
 ```
 
 Where the options are as follows:
