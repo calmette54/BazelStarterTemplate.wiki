@@ -1,9 +1,9 @@
-## Overview
+# Overview
 
-## PR checks
+# PR checks
 
-## Releases
+# Releases
 
-### Semantic versioning
+## Semantic versioning
 
-### Attachments
+## Attachments
