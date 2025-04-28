@@ -19,7 +19,9 @@ The command has the following structure:
 bazelisk build --config=<arch> //standalone:tar [options]
 ```
 
-Where the options are as follows:
+The `--config=<arch>` can be used with the following values `x86_64` or `aarch64`.
+
+The options are as follows:
 
 | Context | Description                                        | CLI flags                                              |
 |---------|----------------------------------------------------|--------------------------------------------------------|
@@ -27,7 +29,6 @@ Where the options are as follows:
 | WIP     | Stamp OCI-image with `{commit-sha}` (Meant for CI) | --revision_mode=DIRTY --commit_sha=<commit-sha>        |
 | Dirty   | No particular version is stamped                   |                                                        |
 
-The `--config=<arch>` can be used with the following values `x86_64` or `aarch64`.
 
 ## OCI-images
 
