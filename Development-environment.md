@@ -1,7 +1,7 @@
-## Overview
+# Overview
 
-## Packages
+# Packages
 
-## Shell scripts
+# Shell scripts
 
-## Pre-commit hooks
+# Pre-commit hooks
