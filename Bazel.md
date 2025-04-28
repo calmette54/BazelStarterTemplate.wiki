@@ -84,4 +84,6 @@ bazelisk run standalone:push_image
 
 ## Format
 
+> [!WARNING]
+> Intended for pre-commit hook usage.
 ## Linter
