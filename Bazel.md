@@ -102,6 +102,19 @@ bazelisk run standalone:push_image
 
 # Extras
 
+## Documentation
+
+There is a target to build the documentation using doxygen. 
+
+```
+bazelisk build //documentation:docs
+```
+
+The output (typically located in `bazel-bin/documentation/html`) contains the necessary files to render the documentation in a browser. 
+
+> [!TIP]
+> Try opening the `index.html` file with a browser and surf the documentation.
+
 ## Format
 
 > [!WARNING]
